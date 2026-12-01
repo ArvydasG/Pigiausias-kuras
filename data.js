@@ -1101,7 +1101,7 @@ const stationsData = [
         "prices": {
             "A95": 1.632,
             "A98": null,
-            "Diesel": 2.132,
+            "Diesel": 2.098,
             "LPG": null
         },
         "id": 73
