@@ -1305,20 +1305,6 @@ const hgvData = [
         "name": "🚛 Pakelės poilsio zona",
         "type_label": "Pakelės poilsio zona",
         "address": "",
-        "lat": 55.0411526,
-        "lng": 24.2250514,
-        "logo": "🚛",
-        "is_near_gas_station": false,
-        "near_station_name": "",
-        "capacity": "",
-        "prices": {
-            "Vilkikams": 1
-        }
-    },
-    {
-        "name": "🚛 Pakelės poilsio zona",
-        "type_label": "Pakelės poilsio zona",
-        "address": "",
         "lat": 54.5207717,
         "lng": 25.1770585,
         "logo": "🚛",
